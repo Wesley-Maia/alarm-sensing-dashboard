@@ -63,3 +63,12 @@ assets/.cache/
 logs/
 *.log
 *.tmp
+
+# Gráficos/imagens gerados
+*.png
+*.jpg
+*.jpeg
+*.svg
+plots/
+outputs/
+figures/
